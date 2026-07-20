@@ -1,0 +1,57 @@
+type: http_request
+model: http_request
+id: rq_spfNGSo5So
+createdAt: 2026-07-20T17:31:22.851355300
+updatedAt: 2026-07-20T17:34:43.835342200
+workspaceId: wk_7XbvqifyDV
+folderId: fl_FpMic2TKEn
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: A requisição recebe como parametro um ticket do Movidesk e pesquisa dentro das tasks do Jira aquele que tem o campo de ticket preenchido com o valor parametrizado. Feito para verificar se não há tickets relacionados já enviados e no caso de reenvio poder tratar. Também usado no cenário de tickets relacionados para ter somente uma task no Jira mesmo que tenha 20 tickets do Movidesk sobre o mesmo problema.
+headers:
+- enabled: true
+  name: Authorization
+  value: ${[ JiraToken ]}
+  id: vbTCv9Uw0y
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: cg3UIPxQFq
+- enabled: true
+  name: ''
+  value: ''
+  id: jmbFme9rsk
+method: GET
+name: Pesquisa com ticket Movidesk
+sortPriority: 0.0
+url: https://certtus-team.atlassian.net/rest/api/3/search/jql
+urlParameters:
+- enabled: true
+  name: jql
+  value: Ticket = 155355
+  id: GwzmZSMYtq
+- enabled: true
+  name: fields
+  value: key
+  id: rbU9Ix0JmP
+- enabled: true
+  name: ''
+  value: ''
+  id: PJPrd2kMN3
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

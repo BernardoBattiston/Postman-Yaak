@@ -1,0 +1,45 @@
+type: http_request
+model: http_request
+id: rq_cXtMgaX5CK
+createdAt: 2026-07-20T16:30:12.286133100
+updatedAt: 2026-07-20T17:04:50.237506700
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: Requisição que pega todos os IDs de artigos de dentro da base de conhecimento
+headers: []
+method: GET
+name: Todos Artigos IDs
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/kb/article
+urlParameters:
+- enabled: true
+  name: q
+  value: artigo
+  id: McyK2hZ9RJ
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: VBFRZ2iT3V
+- enabled: true
+  name: ''
+  value: ''
+  id: TrY7Mj8bnx
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

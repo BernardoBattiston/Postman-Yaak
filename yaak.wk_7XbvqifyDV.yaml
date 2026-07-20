@@ -1,0 +1,21 @@
+type: workspace
+model: workspace
+id: wk_7XbvqifyDV
+createdAt: 2026-07-20T14:57:40.456803200
+updatedAt: 2026-07-20T18:00:15.093262700
+authentication: {}
+authenticationType: null
+description: ''
+headers:
+- enabled: true
+  name: ''
+  value: ''
+  id: bGnJki0yAX
+name: Yaak
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0
+settingDnsOverrides: []
+settingSendCookies: false
+settingStoreCookies: false

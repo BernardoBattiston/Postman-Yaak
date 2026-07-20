@@ -1,0 +1,63 @@
+type: http_request
+model: http_request
+id: rq_zWdck85Gta
+createdAt: 2026-07-20T17:18:16.031933200
+updatedAt: 2026-07-20T17:20:54.397967800
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+        "customFieldValues": [{
+            "customFieldId": 139281,
+            "customFieldRuleId": 63455,
+            "line": 1,
+            "value": "i*cm5}$=]JqQg9.F",
+            "items": []
+        }]
+    }
+bodyType: application/json
+description: Altera os dados de um campo dos cadastro de empresas/pessoas dentro do Movidesk.
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+- enabled: true
+  name: Cookie
+  value: culture=pt-BR
+  id: null
+method: PATCH
+name: Altera dados Empresa/Pessoa
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/persons
+urlParameters:
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: crWXGQ3eku
+- enabled: true
+  name: id
+  value: '34135'
+  id: UrtMkfvqG7
+- enabled: true
+  name: ''
+  value: ''
+  id: NdpASuRIpe
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

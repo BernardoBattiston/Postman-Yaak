@@ -1,0 +1,28 @@
+type: folder
+model: folder
+id: fl_ixdFtnPuXx
+createdAt: 2026-07-20T16:29:50.478436300
+updatedAt: 2026-07-20T16:29:50.478436900
+workspaceId: wk_7XbvqifyDV
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: Movidesk
+sortPriority: -1784564990471.0
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

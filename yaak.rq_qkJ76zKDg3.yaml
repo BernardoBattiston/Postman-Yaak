@@ -1,0 +1,60 @@
+type: http_request
+model: http_request
+id: rq_qkJ76zKDg3
+createdAt: 2026-07-20T17:35:34.015318300
+updatedAt: 2026-07-20T17:37:13.291970700
+workspaceId: wk_7XbvqifyDV
+folderId: fl_FpMic2TKEn
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+        "fields": {
+            "priority": {
+                "id": "10001"
+            }
+        },
+        "transition": {
+            "id": "24"
+        }
+    }
+bodyType: application/json
+description: Altera campos personalizados dentro do Jira, aqui mais especificamente altera os dados de prioridade de um ticket.
+headers:
+- enabled: true
+  name: Authorization
+  value: ${[ JiraToken ]}
+  id: yqMV7wIpfc
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hmKtFPwkHy
+- enabled: true
+  name: Cookie
+  value: atlassian.xsrf.token=ff597bf684e00e440b30bf076619021c21556098_lin; atlassian.xsrf.token=f1691a3d65d607813b5cd4c8abb84f5f50978611_lin
+  id: R6nFNEEjB8
+- enabled: true
+  name: ''
+  value: ''
+  id: 89Qjzd92Np
+method: PUT
+name: Altera campos Tasks
+sortPriority: 0.0
+url: https://certtus-team.atlassian.net/rest/api/3/issue/URG-5293
+urlParameters: []
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

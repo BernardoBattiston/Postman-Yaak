@@ -1,0 +1,66 @@
+type: http_request
+model: http_request
+id: rq_QdQ2JpMqSh
+createdAt: 2026-07-20T17:15:13.705077300
+updatedAt: 2026-07-20T17:18:09.772665300
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+        "actions": [{
+            "type": 1,
+            "description": "Anotação Privada",
+            "isPrivate": true,
+            "justification": "Anotação Privada"
+        }]
+    }
+bodyType: application/json
+description: "Gera anotação pública ou privada dentro de um ticket do Movidesk. \nUsada dentro da Lambda de devolução de tarefas do Jira para o Movidesk, para fazer o retorno para os analistas de suporte tanto para o cliente sobre a alteração que foi feita. "
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: uiE7iUDqVH
+- enabled: true
+  name: Cookie
+  value: culture=pt-BR
+  id: dD5kImJw89
+- enabled: true
+  name: ''
+  value: ''
+  id: 7rBbI3S702
+method: PATCH
+name: Gera anotação Ticket
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/tickets
+urlParameters:
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: z3c8vkQYdM
+- enabled: true
+  name: id
+  value: '115798'
+  id: BpnJJ4kcWb
+- enabled: true
+  name: ''
+  value: ''
+  id: PdM48HuuGG
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

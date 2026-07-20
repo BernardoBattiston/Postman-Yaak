@@ -1,0 +1,45 @@
+type: http_request
+model: http_request
+id: rq_wJTm8kKGF6
+createdAt: 2026-07-20T17:27:30.629589100
+updatedAt: 2026-07-20T17:31:18.655977700
+workspaceId: wk_7XbvqifyDV
+folderId: fl_FpMic2TKEn
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: Verifica opções disponíveis dentro de um campo multiseleção, nesse caso aqui ele verifica as opções dentro do campo clientes, usado durante o processo de melhoria da Lambda de envio de ticket do Movidesk para o Jira para também cadastrar o cliente solicitante.
+headers:
+- enabled: true
+  name: Authorization
+  value: ${[ JiraToken ]}
+  id: xVx2kF88m2
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: YZFc56QGxu
+- enabled: true
+  name: ''
+  value: ''
+  id: UciZXvTjK8
+method: GET
+name: Opções campo multiseleção
+sortPriority: 0.0
+url: https://certtus-team.atlassian.net/rest/api/3/field/customfield_10071/context/10186/option
+urlParameters: []
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

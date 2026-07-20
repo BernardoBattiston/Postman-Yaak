@@ -1,0 +1,53 @@
+type: http_request
+model: http_request
+id: rq_emiZ4GLFUs
+createdAt: 2026-07-20T17:20:37.477919800
+updatedAt: 2026-07-20T17:23:46.756571
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: Apresenta todos os cadatros de empresas dentro do Movidesk, usa a API de pessoas porém filtra dentro dela para apresentar somente cadastros de empresas.
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+- enabled: true
+  name: Cookie
+  value: culture=pt-BR
+  id: null
+method: GET
+name: Todas Empresas
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/persons
+urlParameters:
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: wUCWENDpEi
+- enabled: true
+  name: $filter
+  value: accessProfile eq 'Clientes (Usuário)' and cpfCnpj ne null and classification ne null
+  id: uG2JsdKesZ
+- enabled: true
+  name: ''
+  value: ''
+  id: wgfViHIFu4
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

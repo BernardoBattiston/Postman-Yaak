@@ -1,0 +1,28 @@
+type: folder
+model: folder
+id: fl_FpMic2TKEn
+createdAt: 2026-07-20T17:25:37.246334700
+updatedAt: 2026-07-20T17:25:37.246335400
+workspaceId: wk_7XbvqifyDV
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: Jira
+sortPriority: -1784568337244.0
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

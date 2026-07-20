@@ -1,0 +1,47 @@
+type: http_request
+model: http_request
+id: rq_RFJirq9Xq9
+createdAt: 2026-07-20T17:07:03.650128
+updatedAt: 2026-07-20T17:15:10.617238500
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: |-
+  Requisição de imagens que estão anexadas nos tickets do Movidesk permitindo que sejam feitos downloads.
+  Usado dentro da Lambda de envio de tickets do Movidesk X Jira, ela faz o download da imagem e faz o envio para dentro do S3 que gera um link e esse link é anexado no Jira.
+headers: []
+method: GET
+name: Imagens
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/storage/download
+urlParameters:
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: qBw4X9qI4h
+- enabled: true
+  name: id
+  value: 977C49FA455F3310AC34F6A61F2D36C8
+  id: gHrKFYqcQc
+- enabled: true
+  name: ''
+  value: ''
+  id: afB4VYUZwu
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

@@ -1,0 +1,63 @@
+type: http_request
+model: http_request
+id: rq_sghTRWtFEb
+createdAt: 2026-07-20T17:07:43.993657300
+updatedAt: 2026-07-20T17:13:57.508928500
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+        "baseStatus": 1,
+        "status": 1,
+        "justification": 1
+    }
+bodyType: application/json
+description: "Altera informações importantes sobre a configuração do ticket. \nUsado dentro da Lambda de devolução do Jira X Movidesk, onde alteramos os status do ticket do Movidesk para que volte seus status como responsabilidade do suporte."
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hYGZXEEYVk
+- enabled: true
+  name: Cookie
+  value: culture=pt-BR
+  id: GxUrWYMWQE
+- enabled: true
+  name: ''
+  value: ''
+  id: YPRTNFK72A
+method: PATCH
+name: Update informações Ticket
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/tickets
+urlParameters:
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: 8hwGU0IyTA
+- enabled: true
+  name: id
+  value: '115798'
+  id: 5fbMaXdHTq
+- enabled: true
+  name: ''
+  value: ''
+  id: 74CBzRRMEb
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

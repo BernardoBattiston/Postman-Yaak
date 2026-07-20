@@ -1,0 +1,45 @@
+type: http_request
+model: http_request
+id: rq_PDKvKcgjvf
+createdAt: 2026-07-20T17:37:33.858319300
+updatedAt: 2026-07-20T17:38:03.085050500
+workspaceId: wk_7XbvqifyDV
+folderId: fl_FpMic2TKEn
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: Authorization
+  value: ${[ JiraToken ]}
+  id: MEfGvUVsdf
+- enabled: true
+  name: Cookie
+  value: atlassian.xsrf.token=f1691a3d65d607813b5cd4c8abb84f5f50978611_lin
+  id: 5IDjsw7iXD
+- enabled: true
+  name: ''
+  value: ''
+  id: AZSInxza6h
+method: GET
+name: Default
+sortPriority: 0.0
+url: https://certtus-team.atlassian.net/rest/api/3/issue/URG-5293
+urlParameters: []
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

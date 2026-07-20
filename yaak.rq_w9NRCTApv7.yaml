@@ -1,0 +1,53 @@
+type: http_request
+model: http_request
+id: rq_w9NRCTApv7
+createdAt: 2026-07-20T17:06:03.777005
+updatedAt: 2026-07-20T17:06:55.477365800
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Absolut Ticket
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/tickets
+urlParameters:
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: vU4JFci7jM
+- enabled: true
+  name: id
+  value: '155355'
+  id: aRt4eCA56t
+- enabled: true
+  name: $select
+  value: slaSolutionDate,slaSolutionChangedByUser,serviceFirstLevelId,lastUpdate,createdDate,justification,status,urgency,category,subject,id
+  id: 4Mur4szNQW
+- enabled: true
+  name: $expand
+  value: ownerHistories($select=ownerTeam),ownerHistories($expand=owner($select=businessName,id)),customFieldValues($select=value,customFieldRuleId,customFieldId),actions($select=createdDate,description,type,id),actions($expand=attachments($select=path,fileName)),actions($expand=createdBy($select=id)),clients($select=profileType,personType,id),clients($expand=organization($select=profileType,personType,id),createdBy($select=profileType,personType,id)),createdBy($select=profileType,personType,id),slaSolutionChangedBy($select=profileType,personType,id)
+  id: n5eyVw279R
+- enabled: true
+  name: ''
+  value: ''
+  id: c2r95cuEV4
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

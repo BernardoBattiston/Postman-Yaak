@@ -1,0 +1,41 @@
+type: http_request
+model: http_request
+id: rq_8fKTKJExdb
+createdAt: 2026-07-20T14:57:55.831517200
+updatedAt: 2026-07-20T17:11:06.630290
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: Token temporário que permite redirecionamento direto para Movidesk. Essa é a requisição feita dentro da "Central de Relacionamento" para fazer o direcionamento da central para o Movidesk sem passar por outra tela de Login
+headers: []
+method: POST
+name: Token Temporário
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/login/generateToken
+urlParameters:
+- enabled: true
+  name: token
+  value: 8ca32081-8912-497c-a6ee-b7793224a4cf
+  id: 5AKKtSswCv
+- enabled: true
+  name: username
+  value: coopermotores@gmail.com
+  id: xTcT48D2kx
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

@@ -1,0 +1,57 @@
+type: http_request
+model: http_request
+id: rq_dFTU7TXRZW
+createdAt: 2026-07-20T17:35:04.164230600
+updatedAt: 2026-07-20T17:35:19.241111600
+workspaceId: wk_7XbvqifyDV
+folderId: fl_FpMic2TKEn
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: Authorization
+  value: ${[ JiraToken ]}
+  id: 0CRVr8NMAP
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: UeZPgE4EzI
+- enabled: true
+  name: Cookie
+  value: atlassian.xsrf.token=f1691a3d65d607813b5cd4c8abb84f5f50978611_lin
+  id: 7KHex5GXbw
+- enabled: true
+  name: ''
+  value: ''
+  id: 8M2Qws4BDN
+method: GET
+name: Opções de Issue
+sortPriority: 0.0
+url: https://certtus-team.atlassian.net/rest/api/3/issue/createmeta
+urlParameters:
+- enabled: true
+  name: projectKeys
+  value: URG
+  id: null
+- enabled: true
+  name: expand
+  value: projects.issuetypes.fields' \
+  id: null
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

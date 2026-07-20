@@ -1,0 +1,45 @@
+type: http_request
+model: http_request
+id: rq_TKsFSSe72S
+createdAt: 2026-07-20T17:03:39.648566500
+updatedAt: 2026-07-20T17:11:35.828044500
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: Requisição que espera o artigo como parametro para que possa pegar todos os dados porém de um único artigo
+headers: []
+method: GET
+name: Artigo por ID
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/article/329486
+urlParameters:
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: 2JWcxjZPby
+- enabled: false
+  name: ''
+  value: ''
+  id: cGBq7KcjMY
+- enabled: true
+  name: ''
+  value: ''
+  id: rXSyekDDzX
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

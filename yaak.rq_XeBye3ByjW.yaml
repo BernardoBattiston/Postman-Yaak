@@ -1,0 +1,45 @@
+type: http_request
+model: http_request
+id: rq_XeBye3ByjW
+createdAt: 2026-07-20T17:04:40.686316900
+updatedAt: 2026-07-20T17:12:14.868395800
+workspaceId: wk_7XbvqifyDV
+folderId: fl_ixdFtnPuXx
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: Permite extrair os dados de pessoas e empresas (são a mesma coisa dentro do Movidesk). Com a base dessa requisição consegue se ver toda a parte do cadastro
+headers: []
+method: GET
+name: Dados Empresa/Pessoa
+sortPriority: 0.0
+url: https://api.movidesk.com/public/v1/persons
+urlParameters:
+- enabled: true
+  name: token
+  value: ${[ MovideskToken ]}
+  id: Ecmcn0Fr5v
+- enabled: true
+  name: filter
+  value: id eq '662059438'
+  id: aqzCtxMrzD
+- enabled: true
+  name: ''
+  value: ''
+  id: 39peYhz6HK
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0
